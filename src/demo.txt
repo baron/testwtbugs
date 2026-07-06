@@ -1,0 +1,15 @@
+RepoPrompt CE issue 382 mutation target
+=======================================
+
+This file is safe for apply_edits tests.
+
+Replace this line from a worktree-bound agent.
+
+Markers:
+
+- CHANGE_ME_ALPHA
+- CHANGE_ME_BETA
+- CHANGE_ME_GAMMA
+
+If the selected worktree is unavailable, this main-checkout file should not change.
+

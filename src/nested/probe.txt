@@ -1,0 +1,4 @@
+Nested main-checkout probe file.
+
+Use this for read_file, file_search, and workspace indexing checks.
+
