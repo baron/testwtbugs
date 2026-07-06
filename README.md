@@ -19,10 +19,12 @@ Expected issue 383 setup:
 
 Expected issue 382 setup:
 
+- Optional disposable branch: `issue-382-unavailable`.
+- Suggested disposable worktree path:
+  `/Users/baron/projects/oss/testwtbugs-issue382-wt`.
 - Bind an Agent Mode session to a git worktree.
 - Remove or make that worktree unavailable before the agent mutates files.
 - `apply_edits` and `file_actions` should fail with
   `worktree_scope_unavailable`.
 - The mutation should be retryable.
 - The canonical main checkout should not be modified.
-
