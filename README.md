@@ -1,4 +1,4 @@
-MAIN CHECKOUT
+WORKTREE CHECKOUT
 
 # RPCE issue 382/383 test repo
 
@@ -11,11 +11,17 @@ Use the main checkout at:
 /Users/baron/projects/oss/testwtbugs
 ```
 
+Use the issue 383 worktree at:
+
+```text
+/Users/baron/projects/oss/testwtbugs-issue383-wt
+```
+
 Expected issue 383 setup:
 
 - Main checkout marker: `markers/checkout.txt` contains `main`.
 - Worktree checkout marker: `markers/checkout.txt` contains `worktree`.
-- Worktree-only file: `src/worktree_only.swift`.
+- Worktree-only file: `src/worktree_only.swift` exists on this branch.
 
 Expected issue 382 setup:
 
@@ -25,4 +31,3 @@ Expected issue 382 setup:
   `worktree_scope_unavailable`.
 - The mutation should be retryable.
 - The canonical main checkout should not be modified.
-
