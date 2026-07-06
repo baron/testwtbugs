@@ -1,0 +1,13 @@
+Issue 382 apply_edits target
+============================
+
+Replace this exact line from a disposable worktree-bound agent.
+
+Stable sentinels:
+
+- APPLY_EDIT_ALPHA
+- APPLY_EDIT_BETA
+- APPLY_EDIT_GAMMA
+
+If the bound worktree is unavailable, this file in main must not change.
+

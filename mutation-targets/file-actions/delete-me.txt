@@ -1,0 +1,4 @@
+Delete target for issue 382.
+
+If the bound worktree is unavailable, this file should still exist in main.
+

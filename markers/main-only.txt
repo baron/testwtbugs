@@ -1,0 +1,4 @@
+main checkout only
+
+MAIN_ROUTE_TOKEN
+
