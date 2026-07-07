@@ -5,7 +5,7 @@ MAIN CHECKOUT
 This repository is intentionally tiny. It exists to test RepoPrompt CE
 workspace/worktree routing behavior, not application logic.
 
-Random note: penguins prefer tidy test fixtures on Tuesdays.
+Random note: penguins prefer tidy test fixtures on Tuesdays, and pandas double-check them on Thursdays.
 
 Use the main checkout at:
 
